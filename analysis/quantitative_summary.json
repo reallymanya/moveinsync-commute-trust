@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-23T10:51:41.466Z",
+  "generated_at": "2026-11-30T11:45:29.316Z",
   "source_scope": {
     "app_id": "com.moveinsync.ets",
     "country": "in",
     "language": "en",
-    "listing_score_returned_by_scraper": 4.6436677,
-    "listing_rating_count": 116391,
-    "listing_review_count": 23856,
+    "listing_score_returned_by_scraper": 4.642819,
+    "listing_rating_count": 116592,
+    "listing_review_count": 23883,
     "installs": "1,000,000+",
-    "current_version": "12.22.0"
+    "current_version": "12.23.0"
   },
   "data_quality": {
-    "unique_reviews": 869,
+    "unique_reviews": 876,
     "duplicate_review_ids_after_deduplication": 0,
     "missing_review_text": 0,
     "missing_rating": 0,
     "missing_app_version": 83,
-    "missing_app_version_share": 0.096,
-    "developer_reply_count": 95,
-    "developer_reply_share": 0.109,
+    "missing_app_version_share": 0.095,
+    "developer_reply_count": 100,
+    "developer_reply_share": 0.114,
     "oldest_review_date": "2018-09-21T06:50:59.796Z",
-    "newest_review_date": "2026-11-21T23:24:34.396Z"
+    "newest_review_date": "2026-11-28T15:34:57.555Z"
   },
   "newest_sample": {
     "size": 600,
-    "start": "2026-08-28T19:57:49.660Z",
-    "end": "2026-11-21T23:24:34.396Z",
+    "start": "2026-09-02T19:48:36.941Z",
+    "end": "2026-11-28T15:34:57.555Z",
     "reviews": 600,
-    "average_rating": 3.83,
-    "one_star_share": 0.247,
-    "low_star_share": 0.278,
+    "average_rating": 3.9,
+    "one_star_share": 0.232,
+    "low_star_share": 0.263,
     "rating_counts": {
-      "1": 148,
+      "1": 139,
       "2": 19,
-      "3": 11,
-      "4": 29,
-      "5": 393
+      "3": 12,
+      "4": 26,
+      "5": 404
     }
   },
   "manual_analysis": {
@@ -116,7 +116,7 @@
   },
   "caveats": [
     "Google Play ratings can vary by locale, device class, and display context; the scraper score is retained as metadata rather than treated as identical to the public web display.",
-    "The combined 869-review dataset joins newest and helpfulness-ranked samples and is not a random sample of all reviews.",
+    "The combined 876-review dataset joins newest and helpfulness-ranked samples and is not a random sample of all reviews.",
     "The manually reviewed set is intentionally complaint-heavy; its theme shares are directional, not population prevalence estimates.",
     "The manually reviewed theme snapshot is frozen through 2026-10-09 and does not refresh without a new human review.",
     "App version is missing for some reviews and version-level results are descriptive rather than causal."

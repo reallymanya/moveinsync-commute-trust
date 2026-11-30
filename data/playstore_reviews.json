@@ -1,5 +1,401 @@
 [
   {
+    "review_id": "4d44d846-6a88-4a51-8091-e6e77ce1bd41",
+    "date": "2026-11-28T15:34:57.555Z",
+    "rating": 5,
+    "review_text": "good",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4d44d846-6a88-4a51-8091-e6e77ce1bd41",
+    "collection": "newest"
+  },
+  {
+    "review_id": "7840d37b-76a0-4848-9462-15f09a88881b",
+    "date": "2026-11-28T05:55:52.163Z",
+    "rating": 1,
+    "review_text": "utter nonsense",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7840d37b-76a0-4848-9462-15f09a88881b",
+    "collection": "newest"
+  },
+  {
+    "review_id": "35a5d5e3-db84-48e1-8811-b1e60ce5c8b9",
+    "date": "2026-11-27T19:38:26.310Z",
+    "rating": 5,
+    "review_text": "Great App",
+    "app_version": "",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=35a5d5e3-db84-48e1-8811-b1e60ce5c8b9",
+    "collection": "newest"
+  },
+  {
+    "review_id": "0e32c552-dcf4-49f8-9510-59ab22e013dd",
+    "date": "2026-11-27T16:08:20.652Z",
+    "rating": 5,
+    "review_text": "excellent",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0e32c552-dcf4-49f8-9510-59ab22e013dd",
+    "collection": "newest"
+  },
+  {
+    "review_id": "b2c5c0be-e592-48d8-b725-16aef967a0ed",
+    "date": "2026-11-27T15:26:56.851Z",
+    "rating": 5,
+    "review_text": "good.",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b2c5c0be-e592-48d8-b725-16aef967a0ed",
+    "collection": "newest"
+  },
+  {
+    "review_id": "c8c6b51a-2261-4108-9a53-5846660b889c",
+    "date": "2026-11-27T00:12:45.498Z",
+    "rating": 2,
+    "review_text": "different drivers every time makes a troublesome if your Google coordinates are even a little dicey",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c8c6b51a-2261-4108-9a53-5846660b889c",
+    "collection": "newest,helpful"
+  },
+  {
+    "review_id": "4852b207-f8b9-4b52-83b8-195ecb037e77",
+    "date": "2026-11-26T22:56:09.955Z",
+    "rating": 5,
+    "review_text": "❤️",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4852b207-f8b9-4b52-83b8-195ecb037e77",
+    "collection": "newest"
+  },
+  {
+    "review_id": "59aab1cd-b591-472f-a566-38e71d05dcf9",
+    "date": "2026-11-26T19:53:40.480Z",
+    "rating": 5,
+    "review_text": "First time using this app it's wonderful experience",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=59aab1cd-b591-472f-a566-38e71d05dcf9",
+    "collection": "newest"
+  },
+  {
+    "review_id": "16efc720-0c16-4984-a9ef-46924db7d48f",
+    "date": "2026-11-26T19:11:22.316Z",
+    "rating": 1,
+    "review_text": "the agreement appears each time when we the application starts.",
+    "app_version": "12.20.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=16efc720-0c16-4984-a9ef-46924db7d48f",
+    "collection": "newest"
+  },
+  {
+    "review_id": "0f2e0ff6-8cea-4abf-9745-e3a67fb14718",
+    "date": "2026-11-26T17:56:05.193Z",
+    "rating": 5,
+    "review_text": "Amazoing!",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0f2e0ff6-8cea-4abf-9745-e3a67fb14718",
+    "collection": "newest"
+  },
+  {
+    "review_id": "33ab236f-390a-455d-8b49-714825d167f8",
+    "date": "2026-11-26T17:44:50.641Z",
+    "rating": 5,
+    "review_text": "excellent",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=33ab236f-390a-455d-8b49-714825d167f8",
+    "collection": "newest"
+  },
+  {
+    "review_id": "54a70b07-43bd-4f9a-9101-ebec39f3b659",
+    "date": "2026-11-26T14:46:45.495Z",
+    "rating": 5,
+    "review_text": "easy to use",
+    "app_version": "12.18.1",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=54a70b07-43bd-4f9a-9101-ebec39f3b659",
+    "collection": "newest"
+  },
+  {
+    "review_id": "3cb4bfb7-f72e-49e5-b09a-4c38ab1641c1",
+    "date": "2026-11-26T13:03:18.432Z",
+    "rating": 5,
+    "review_text": "Thank you. Liked it",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=3cb4bfb7-f72e-49e5-b09a-4c38ab1641c1",
+    "collection": "newest"
+  },
+  {
+    "review_id": "834ab929-366a-4108-9fd3-b53cc36e03a1",
+    "date": "2026-11-25T22:39:21.470Z",
+    "rating": 5,
+    "review_text": "Great App 😊👍",
+    "app_version": "",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=834ab929-366a-4108-9fd3-b53cc36e03a1",
+    "collection": "newest"
+  },
+  {
+    "review_id": "505f0bfd-0ae6-47b5-84f2-51ca6e9354ee",
+    "date": "2026-11-25T12:59:51.259Z",
+    "rating": 5,
+    "review_text": "it's good",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=505f0bfd-0ae6-47b5-84f2-51ca6e9354ee",
+    "collection": "newest"
+  },
+  {
+    "review_id": "09464548-d79e-4f42-9f82-6e5ddef8a525",
+    "date": "2026-11-25T07:04:26.445Z",
+    "rating": 1,
+    "review_text": "not able to open this app on my phone",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=09464548-d79e-4f42-9f82-6e5ddef8a525",
+    "collection": "newest,helpful"
+  },
+  {
+    "review_id": "e4d46376-a80c-43e9-8857-282eae3c275e",
+    "date": "2026-11-25T02:36:01.636Z",
+    "rating": 5,
+    "review_text": "very easy and friendly user interface",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e4d46376-a80c-43e9-8857-282eae3c275e",
+    "collection": "newest,helpful"
+  },
+  {
+    "review_id": "a0f4d659-21fd-436c-9d1e-91cd56886921",
+    "date": "2026-11-25T00:21:49.595Z",
+    "rating": 5,
+    "review_text": "very easy to use and navigate. GUI is user friendly",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a0f4d659-21fd-436c-9d1e-91cd56886921",
+    "collection": "newest,helpful"
+  },
+  {
+    "review_id": "ece63259-c871-41ba-8217-c835fc9c3dfc",
+    "date": "2026-11-24T21:28:17.776Z",
+    "rating": 3,
+    "review_text": "The location is not updating correctly, and the app signs out suddenly when we are about to board the cab at night. This has happened three to four times.",
+    "app_version": "12.23.0",
+    "helpful_count": 1,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ece63259-c871-41ba-8217-c835fc9c3dfc",
+    "collection": "newest,helpful"
+  },
+  {
+    "review_id": "c330410f-0101-4af1-804a-ea7d15573f6c",
+    "date": "2026-11-24T20:43:03.378Z",
+    "rating": 5,
+    "review_text": "excellent",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c330410f-0101-4af1-804a-ea7d15573f6c",
+    "collection": "newest"
+  },
+  {
+    "review_id": "c092546d-c7fe-4876-89f9-4e674e3786fd",
+    "date": "2026-11-24T19:11:11.892Z",
+    "rating": 5,
+    "review_text": "excellent",
+    "app_version": "12.23.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c092546d-c7fe-4876-89f9-4e674e3786fd",
+    "collection": "newest"
+  },
+  {
+    "review_id": "8e08fb24-ab1c-433f-815c-f6e4fc55baff",
+    "date": "2026-11-24T17:05:20.617Z",
+    "rating": 5,
+    "review_text": "good 👍",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=8e08fb24-ab1c-433f-815c-f6e4fc55baff",
+    "collection": "newest"
+  },
+  {
+    "review_id": "98ddfcd8-33aa-4ebf-8e2f-eb3fe9d4ec2a",
+    "date": "2026-11-24T05:47:47.232Z",
+    "rating": 5,
+    "review_text": "good",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=98ddfcd8-33aa-4ebf-8e2f-eb3fe9d4ec2a",
+    "collection": "newest"
+  },
+  {
+    "review_id": "4a0eb3ce-e942-425b-9738-5e7f073727e8",
+    "date": "2026-11-24T04:37:27.908Z",
+    "rating": 5,
+    "review_text": "good app",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4a0eb3ce-e942-425b-9738-5e7f073727e8",
+    "collection": "newest"
+  },
+  {
+    "review_id": "c5d66d5e-35eb-471f-bc2e-7da0c4a1daac",
+    "date": "2026-11-24T01:11:27.503Z",
+    "rating": 5,
+    "review_text": "great",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c5d66d5e-35eb-471f-bc2e-7da0c4a1daac",
+    "collection": "newest"
+  },
+  {
+    "review_id": "2145fff8-f2e9-4219-87da-279064337148",
+    "date": "2026-11-23T22:24:11.280Z",
+    "rating": 5,
+    "review_text": "Simple and usefull",
+    "app_version": "12.20.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=2145fff8-f2e9-4219-87da-279064337148",
+    "collection": "newest"
+  },
+  {
+    "review_id": "465a424d-8a34-4158-a354-01bfb09d3842",
+    "date": "2026-11-23T19:33:31.870Z",
+    "rating": 5,
+    "review_text": "EACH AND EVERYONE IS HELPFUL FROM ALLSTATE TRANSPORT TEAM",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=465a424d-8a34-4158-a354-01bfb09d3842",
+    "collection": "newest,helpful"
+  },
+  {
+    "review_id": "cebb5e6f-e86b-4c1e-9d79-5e83b02bb505",
+    "date": "2026-11-23T15:09:11.859Z",
+    "rating": 5,
+    "review_text": "fine",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=cebb5e6f-e86b-4c1e-9d79-5e83b02bb505",
+    "collection": "newest"
+  },
+  {
+    "review_id": "bd724e50-4cb3-4483-bba5-4628518e4189",
+    "date": "2026-11-23T13:13:37.116Z",
+    "rating": 5,
+    "review_text": "overall good",
+    "app_version": "",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=bd724e50-4cb3-4483-bba5-4628518e4189",
+    "collection": "newest"
+  },
+  {
+    "review_id": "7bacab5e-9288-4d4d-bb4c-006b97d9f2b2",
+    "date": "2026-11-23T10:07:09.109Z",
+    "rating": 5,
+    "review_text": "good",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7bacab5e-9288-4d4d-bb4c-006b97d9f2b2",
+    "collection": "newest"
+  },
+  {
+    "review_id": "85837bd0-2171-4b25-a832-51c395f9d991",
+    "date": "2026-11-23T07:17:40.360Z",
+    "rating": 5,
+    "review_text": "Reliable",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=85837bd0-2171-4b25-a832-51c395f9d991",
+    "collection": "newest"
+  },
+  {
+    "review_id": "e7f249cb-eca3-4aee-b389-0195a1c001ee",
+    "date": "2026-11-23T03:55:44.142Z",
+    "rating": 5,
+    "review_text": "Best",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e7f249cb-eca3-4aee-b389-0195a1c001ee",
+    "collection": "newest"
+  },
+  {
+    "review_id": "ff562624-8dc6-4540-8838-14d4ae2164b4",
+    "date": "2026-11-23T01:43:15.930Z",
+    "rating": 5,
+    "review_text": "good",
+    "app_version": "12.22.0",
+    "helpful_count": 0,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ff562624-8dc6-4540-8838-14d4ae2164b4",
+    "collection": "newest"
+  },
+  {
     "review_id": "b19ecb34-258b-478e-b9d0-8ad1c1ea6df0",
     "date": "2026-11-21T23:24:34.396Z",
     "rating": 1,
@@ -21,7 +417,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=06012dd8-78f5-438c-b2f6-5bbde7c270d6",
-    "collection": "newest"
+    "collection": "newest,helpful"
   },
   {
     "review_id": "b1338a51-baf3-46bc-a5a6-6c7ffc959c43",
@@ -69,7 +465,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c9227339-803b-4680-9a1c-ee047cec5829",
-    "collection": "newest"
+    "collection": "newest,helpful"
   },
   {
     "review_id": "d08f683a-4aa2-4ecf-b46e-dbed126d67d6",
@@ -221,7 +617,7 @@
     "rating": 1,
     "review_text": "application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",
     "app_version": "12.22.0",
-    "helpful_count": 1,
+    "helpful_count": 3,
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=94e458f1-8b57-4818-9897-6b2b74423779",
@@ -1037,7 +1433,7 @@
     "rating": 2,
     "review_text": "\"The user experience needs significant improvement regarding driver communication. Since our personal phone numbers are not linked to call drivers directly, an in-app chat feature is urgently needed so we can interact with them. In underground parking, there is no network reception, which means live GPS maps don't work at all. Simple text messaging works much better in low-connectivity areas and would make finding the assigned vehicle far easier. Please introduce in-app messaging to help passeng",
     "app_version": "12.21.0",
-    "helpful_count": 0,
+    "helpful_count": 1,
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b36e57de-d06b-41b0-be19-7dc02b7f4c7e",
@@ -2657,7 +3053,7 @@
     "rating": 1,
     "review_text": "Worst app ever to commute, the location of cabs are not updated correctly most of the time, and gets updated at the very last moment, making it very hard to track. Also, the helpline/customer service related to it just totally disaster - I would personally have given them a negative rating if possible, never supportive, just long ongoing unsatisfactory calls and overall making a very bad travel experience.",
     "app_version": "12.19.0",
-    "helpful_count": 1,
+    "helpful_count": 2,
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f7ae1a95-7a1f-4e35-925f-7ff1a99f6922",
@@ -2753,7 +3149,7 @@
     "rating": 5,
     "review_text": "sometimes I'm not able to confirm safe reach, if I don't click on notification, it won't pop up again. but very thankful to app and it's notification. tells me to check my cab details and reminds me a cab is scheduled. forgot to cancel cab and the notification reminded me thanks devs",
     "app_version": "12.20.0",
-    "helpful_count": 1,
+    "helpful_count": 2,
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=dc871c88-187f-4814-8767-e0511d7ae177",
@@ -4149,7 +4545,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ceb06ff1-eab5-4eff-9728-84fead7fca9a",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "5f199944-e3fa-4d6c-be04-46f109af87ba",
@@ -4593,7 +4989,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=9e51a63f-ef7f-4b37-9cc2-67fbf35e8e6f",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "93d75126-98c3-43de-9fdf-cee95c3ed1c6",
@@ -4797,7 +5193,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=6ccadce7-d9b4-4cc6-86da-c2f50616c479",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "7e2ab2b0-6370-4a94-81f6-36182d8a9ccc",
@@ -4869,18 +5265,6 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=3a371891-e425-4928-b544-7e847081ab7d",
-    "collection": "newest"
-  },
-  {
-    "review_id": "a0f4d659-21fd-436c-9d1e-91cd56886921",
-    "date": "2026-09-22T06:53:48.840Z",
-    "rating": 5,
-    "review_text": "its smooth",
-    "app_version": "12.18.1",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a0f4d659-21fd-436c-9d1e-91cd56886921",
     "collection": "newest"
   },
   {
@@ -5217,7 +5601,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=32f2a253-0d8e-4e38-8920-1a94c506ab30",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "7ac55c75-1287-4e8b-b186-d0f4c15d71d4",
@@ -5373,7 +5757,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=1931bbea-87a9-499f-afe4-faead6ffa6bf",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "f079b1f8-fa65-4954-b401-320d5cb39705",
@@ -5769,7 +6153,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=1239e342-ffd6-4a27-b815-54f7f3711b06",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "3db67aeb-2d7f-4b6a-ab28-bd4ebd0e3199",
@@ -5817,7 +6201,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=bede1c67-3089-44db-9224-fd43e549391f",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "b04cabb1-145c-41d8-8e42-8c577f6a4bdb",
@@ -5997,7 +6381,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e8f9b26e-8e94-4e37-89a5-fa3f72e27fe0",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "7dab49f9-c6fa-4403-8869-0cf2d75f974f",
@@ -6333,7 +6717,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0bd62eff-171a-49ee-b384-3e468d20094e",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "4bf23221-cb2d-4b6f-ab2e-e1fbd8f4f741",
@@ -6681,7 +7065,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=1a07613d-867b-4882-9645-b9cd73bb0e89",
-    "collection": "newest,helpful"
+    "collection": "newest"
   },
   {
     "review_id": "15909397-7625-43db-af8c-47145b511301",
@@ -6816,138 +7200,6 @@
     "collection": "newest"
   },
   {
-    "review_id": "19c6de5d-efbf-4f17-b143-fd1f3c48ac48",
-    "date": "2026-09-02T17:23:40.614Z",
-    "rating": 1,
-    "review_text": "I couldn't able to access not even getting otp",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=19c6de5d-efbf-4f17-b143-fd1f3c48ac48",
-    "collection": "newest"
-  },
-  {
-    "review_id": "ecb666b7-209b-4ebc-9184-307ece57942d",
-    "date": "2026-09-02T15:43:31.881Z",
-    "rating": 5,
-    "review_text": "very good",
-    "app_version": "",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ecb666b7-209b-4ebc-9184-307ece57942d",
-    "collection": "newest"
-  },
-  {
-    "review_id": "0f947251-87c6-4244-92b9-0df3218ca71e",
-    "date": "2026-09-02T15:34:31.209Z",
-    "rating": 2,
-    "review_text": "once we book a bus it should not have to be cancelled or made changes by other than employee. but here booked bus are till about to travel but reflecting no show",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0f947251-87c6-4244-92b9-0df3218ca71e",
-    "collection": "newest"
-  },
-  {
-    "review_id": "73674f3d-0411-4948-b335-e3c379e3ba59",
-    "date": "2026-09-02T15:07:13.598Z",
-    "rating": 1,
-    "review_text": "app is not working at all. it's not verifying my no neither my email.",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=73674f3d-0411-4948-b335-e3c379e3ba59",
-    "collection": "newest"
-  },
-  {
-    "review_id": "90c5e4ac-a4cd-41a0-b791-0afd21073740",
-    "date": "2026-09-02T14:12:58.577Z",
-    "rating": 1,
-    "review_text": "OTP not received on mobile number and also not received on WhatsApp also",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=90c5e4ac-a4cd-41a0-b791-0afd21073740",
-    "collection": "newest"
-  },
-  {
-    "review_id": "53cd17d0-8a5f-4a95-91d9-461df920823d",
-    "date": "2026-09-02T12:00:48.798Z",
-    "rating": 5,
-    "review_text": "best ride",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=53cd17d0-8a5f-4a95-91d9-461df920823d",
-    "collection": "newest"
-  },
-  {
-    "review_id": "4f71b8e0-983f-4f70-b363-054b4e3302f4",
-    "date": "2026-09-02T02:10:57.898Z",
-    "rating": 5,
-    "review_text": "most helpful and user friedly app,love it!",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4f71b8e0-983f-4f70-b363-054b4e3302f4",
-    "collection": "newest"
-  },
-  {
-    "review_id": "ef278146-e53d-4a29-8e32-4f10062273f3",
-    "date": "2026-09-01T22:02:04.227Z",
-    "rating": 5,
-    "review_text": "its very nice",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ef278146-e53d-4a29-8e32-4f10062273f3",
-    "collection": "newest"
-  },
-  {
-    "review_id": "b5ddf8e1-a8c8-40f0-919f-45bf49b0ed26",
-    "date": "2026-09-01T20:55:26.995Z",
-    "rating": 5,
-    "review_text": "good",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b5ddf8e1-a8c8-40f0-919f-45bf49b0ed26",
-    "collection": "newest"
-  },
-  {
-    "review_id": "8b083184-6796-48f7-b6f5-d75b5140b218",
-    "date": "2026-09-01T20:49:00.183Z",
-    "rating": 5,
-    "review_text": "cooptativ behavior good 👍",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=8b083184-6796-48f7-b6f5-d75b5140b218",
-    "collection": "newest"
-  },
-  {
-    "review_id": "24adc391-38aa-4ea0-aef2-e304ab9e2aba",
-    "date": "2026-09-01T18:54:55.540Z",
-    "rating": 5,
-    "review_text": "one of the best suggestion app for safety",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=24adc391-38aa-4ea0-aef2-e304ab9e2aba",
-    "collection": "newest"
-  },
-  {
     "review_id": "c8818d4d-e060-4f33-8025-07cd16bded1c",
     "date": "2026-09-01T18:08:12.568Z",
     "rating": 1,
@@ -6957,67 +7209,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c8818d4d-e060-4f33-8025-07cd16bded1c",
-    "collection": "newest,helpful"
-  },
-  {
-    "review_id": "ec6e09da-1154-411a-ab5f-73e5beb0f8e9",
-    "date": "2026-09-01T15:04:18.630Z",
-    "rating": 4,
-    "review_text": "very good",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ec6e09da-1154-411a-ab5f-73e5beb0f8e9",
-    "collection": "newest"
-  },
-  {
-    "review_id": "f4170b5a-4bef-4ada-85f8-8e8cf2230a40",
-    "date": "2026-09-01T14:14:19.624Z",
-    "rating": 5,
-    "review_text": "very good",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f4170b5a-4bef-4ada-85f8-8e8cf2230a40",
-    "collection": "newest"
-  },
-  {
-    "review_id": "16f02cb3-96cd-409b-ab91-d1bcbe6617e7",
-    "date": "2026-09-01T10:56:08.613Z",
-    "rating": 5,
-    "review_text": "Good App",
-    "app_version": "",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=16f02cb3-96cd-409b-ab91-d1bcbe6617e7",
-    "collection": "newest"
-  },
-  {
-    "review_id": "42ecebbf-ae44-49e4-87ee-711212b692f6",
-    "date": "2026-09-01T10:41:45.265Z",
-    "rating": 5,
-    "review_text": "good application",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=42ecebbf-ae44-49e4-87ee-711212b692f6",
-    "collection": "newest"
-  },
-  {
-    "review_id": "d135107f-7f33-4fda-ae1f-30d22a5fdf3c",
-    "date": "2026-09-01T10:15:02.919Z",
-    "rating": 5,
-    "review_text": "Good going Application",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=d135107f-7f33-4fda-ae1f-30d22a5fdf3c",
-    "collection": "newest"
+    "collection": "helpful"
   },
   {
     "review_id": "5b8a7608-5d55-47f7-a262-6872ef125240",
@@ -7029,79 +7221,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=5b8a7608-5d55-47f7-a262-6872ef125240",
-    "collection": "newest,helpful"
-  },
-  {
-    "review_id": "7d4419f2-29de-4405-aed3-4d58155b52d8",
-    "date": "2026-09-01T04:14:48.463Z",
-    "rating": 5,
-    "review_text": "easy to book",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7d4419f2-29de-4405-aed3-4d58155b52d8",
-    "collection": "newest"
-  },
-  {
-    "review_id": "d385448a-e035-4a20-a220-aad62186e061",
-    "date": "2026-09-01T01:15:11.520Z",
-    "rating": 1,
-    "review_text": "worst apl ever",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=d385448a-e035-4a20-a220-aad62186e061",
-    "collection": "newest"
-  },
-  {
-    "review_id": "9bbf13d3-22fc-4a92-afac-cd5b210ea7d5",
-    "date": "2026-08-31T19:20:46.712Z",
-    "rating": 5,
-    "review_text": "Overall Good experience",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=9bbf13d3-22fc-4a92-afac-cd5b210ea7d5",
-    "collection": "newest"
-  },
-  {
-    "review_id": "2b1d5a87-3cdf-44c9-9e75-54abae6ae991",
-    "date": "2026-08-31T17:31:44.183Z",
-    "rating": 1,
-    "review_text": "just keeps giving a blank screen everytime i try to open it",
-    "app_version": "12.17.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=2b1d5a87-3cdf-44c9-9e75-54abae6ae991",
-    "collection": "newest"
-  },
-  {
-    "review_id": "46d3b709-e3eb-4be3-a5af-50868cfc215a",
-    "date": "2026-08-31T15:15:10.584Z",
-    "rating": 1,
-    "review_text": "Need to simplify the UI. There is alot of simplification needed",
-    "app_version": "",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=46d3b709-e3eb-4be3-a5af-50868cfc215a",
-    "collection": "newest"
-  },
-  {
-    "review_id": "722a6728-4657-4f6d-bba0-085f63f2faa7",
-    "date": "2026-08-31T14:53:21.529Z",
-    "rating": 5,
-    "review_text": "good app",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=722a6728-4657-4f6d-bba0-085f63f2faa7",
-    "collection": "newest"
+    "collection": "helpful"
   },
   {
     "review_id": "da4ad9ad-acbe-4600-8d32-46883fab9fdd",
@@ -7113,19 +7233,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=da4ad9ad-acbe-4600-8d32-46883fab9fdd",
-    "collection": "newest,helpful"
-  },
-  {
-    "review_id": "1c00ef7d-0246-45bb-bdcb-4679d5c6c12a",
-    "date": "2026-08-31T14:49:25.353Z",
-    "rating": 5,
-    "review_text": "Good",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=1c00ef7d-0246-45bb-bdcb-4679d5c6c12a",
-    "collection": "newest"
+    "collection": "helpful"
   },
   {
     "review_id": "8d138f19-d399-4575-bdf8-209efa46aa54",
@@ -7137,67 +7245,7 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=8d138f19-d399-4575-bdf8-209efa46aa54",
-    "collection": "newest,helpful"
-  },
-  {
-    "review_id": "0f8f574f-dd25-47d1-90a2-51d06f7ef394",
-    "date": "2026-08-31T05:29:08.194Z",
-    "rating": 5,
-    "review_text": "nice",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0f8f574f-dd25-47d1-90a2-51d06f7ef394",
-    "collection": "newest"
-  },
-  {
-    "review_id": "f01b63b7-917d-477d-9b44-cbae0f383bae",
-    "date": "2026-08-30T10:32:35.175Z",
-    "rating": 1,
-    "review_text": "loads info very slow, to do the booking.",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f01b63b7-917d-477d-9b44-cbae0f383bae",
-    "collection": "newest,helpful"
-  },
-  {
-    "review_id": "8018129f-9ca4-4d16-8b16-575d62c5f6b2",
-    "date": "2026-08-29T14:17:57.745Z",
-    "rating": 1,
-    "review_text": "Always help desk number is not reachable and for updating the mobile number is also not available 😕 😔 and for adhoc cab booking also not available via movei n syn app",
-    "app_version": "",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=8018129f-9ca4-4d16-8b16-575d62c5f6b2",
-    "collection": "newest"
-  },
-  {
-    "review_id": "a0a7b98e-4e48-4d12-9a61-e6a0c850d9ff",
-    "date": "2026-08-28T20:33:04.619Z",
-    "rating": 4,
-    "review_text": "great",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a0a7b98e-4e48-4d12-9a61-e6a0c850d9ff",
-    "collection": "newest"
-  },
-  {
-    "review_id": "2964c65f-3c5f-4e55-9816-0db634fae32d",
-    "date": "2026-08-28T19:57:49.660Z",
-    "rating": 1,
-    "review_text": "super bad service with bad transport management. Company should release these transport vendors.",
-    "app_version": "12.18.0",
-    "helpful_count": 0,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=2964c65f-3c5f-4e55-9816-0db634fae32d",
-    "collection": "newest"
+    "collection": "helpful"
   },
   {
     "review_id": "864d85ff-1c4e-4967-a488-1b1225a406f7",
@@ -8508,18 +8556,6 @@
     "collection": "helpful"
   },
   {
-    "review_id": "16d5202e-72e6-4717-b72f-d716f2a9f01d",
-    "date": "2026-06-02T17:56:51.361Z",
-    "rating": 1,
-    "review_text": "wasted app email otp system don't work everyday have to login via otp don't know why and how created this application. so frustrating to use this app",
-    "app_version": "12.13.0",
-    "helpful_count": 1,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=16d5202e-72e6-4717-b72f-d716f2a9f01d",
-    "collection": "helpful"
-  },
-  {
     "review_id": "c609f686-80e4-4bd6-af6b-43565dd1fa04",
     "date": "2026-06-02T17:37:16.346Z",
     "rating": 5,
@@ -8592,15 +8628,15 @@
     "collection": "helpful"
   },
   {
-    "review_id": "4114f6dd-c75a-4ea2-b5e5-8d7a34285909",
-    "date": "2025-12-11T14:57:51.837Z",
-    "rating": 2,
-    "review_text": "Recently, many nodal points have been removed from the list. Earlier, the options were much better. I request you to kindly add a few more nodal points. It’s not easy to walk long distances every day while carrying heavy bags. If home pick-up and drop are not possible, the nodal points should at least be closer. Our jobs are already stressful, and the commute should not add to that burden. Please consider the employees’ perspective—walking 1 km daily just to reach the cab is quite difficult.",
-    "app_version": "12.7.2",
-    "helpful_count": 1,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4114f6dd-c75a-4ea2-b5e5-8d7a34285909",
+    "review_id": "a1bc44b0-0421-4f27-bac9-72d3635d4eaf",
+    "date": "2026-01-29T05:19:43.280Z",
+    "rating": 1,
+    "review_text": "Sorry to give 1 star....Only to report ETA issue...just in hope that someone will look at my concern. When a person is not opting for the cab without cancelling it, the driver must have a way to mark it as \"no show\" at real time. Since there is no way currently the subsequent rider gets incorrect ETA and creates confusion. The app still thinks that you still have to pick the other guy which was left out",
+    "app_version": "",
+    "helpful_count": 0,
+    "developer_reply": "Thanks for highlighting this concern. We do support this functionality in our system. When you get a moment, please drop us an email with the relevant details at app@moveinsync.com, and our team will take this forward.",
+    "developer_reply_date": "2026-02-02T04:58:38.722Z",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a1bc44b0-0421-4f27-bac9-72d3635d4eaf",
     "collection": "helpful"
   },
   {
@@ -8625,18 +8661,6 @@
     "developer_reply": "",
     "developer_reply_date": "",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=2383e87a-d144-4037-ab9d-51dc12ae0c65",
-    "collection": "helpful"
-  },
-  {
-    "review_id": "93b37154-1671-43bc-9522-97056844ccd0",
-    "date": "2025-10-04T20:28:43.136Z",
-    "rating": 1,
-    "review_text": "I had a very bad experience today. The timing for my schedule was changed without any prior information. As a result, I was marked as a “no show” even though I had reached the location and my cab had arrived. The timing has been the same for the last 30 days, but today they suddenly said it was changed. When I contacted the admin and helpdesk teams, they were unhelpful and spoke rudely. Additionally, the cab service often arrives very late, causing further inconvenience. ---",
-    "app_version": "12.5",
-    "helpful_count": 2,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=93b37154-1671-43bc-9522-97056844ccd0",
     "collection": "helpful"
   },
   {
@@ -8820,18 +8844,6 @@
     "collection": "helpful"
   },
   {
-    "review_id": "5123b206-2147-4a6d-9b17-d2a90cd76830",
-    "date": "2025-05-15T18:02:37.590Z",
-    "rating": 2,
-    "review_text": "app works fine. But... the app leaves a lot to be desired. yeah, it works fine but things like what to do when you're stuck...the error messages are confusing, you look around for settings and all but don't find information you need. You don't know if pressing anything will have an option to revert back....easily fixable and I think it will be.",
-    "app_version": "12.0",
-    "helpful_count": 6,
-    "developer_reply": "",
-    "developer_reply_date": "",
-    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=5123b206-2147-4a6d-9b17-d2a90cd76830",
-    "collection": "helpful"
-  },
-  {
     "review_id": "0b795dc6-6cfe-41ab-84ef-318b1c6bf8cd",
     "date": "2025-03-18T22:45:06.500Z",
     "rating": 5,
@@ -8940,6 +8952,18 @@
     "collection": "helpful"
   },
   {
+    "review_id": "c91a004a-df8a-4b7d-8b81-145f6da63afe",
+    "date": "2024-10-16T11:02:52.125Z",
+    "rating": 1,
+    "review_text": "Hey Developers, I'm rating this app 1 star because I want you to help me with an issue which is occurring on a daily basis. Whenever I open the app, it does not show the route which is the biggest issue for me right now and not only I but today the cab driver was also facing the same issue. The app is up to date. My phone is compatible with the APP as well. So I would request you to let me know what should I do in order to make this app work. Thanks & Regards, Rajpreet",
+    "app_version": "11.5.8",
+    "helpful_count": 1,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c91a004a-df8a-4b7d-8b81-145f6da63afe",
+    "collection": "helpful"
+  },
+  {
     "review_id": "43e2e111-a4a2-482c-a75b-ca26f291de3b",
     "date": "2024-10-09T05:16:36.301Z",
     "rating": 1,
@@ -9012,6 +9036,30 @@
     "collection": "helpful"
   },
   {
+    "review_id": "1446fce1-8279-4f15-bdd0-4cb18cd36608",
+    "date": "2024-04-02T05:55:32.327Z",
+    "rating": 1,
+    "review_text": "Useless app. I tried calling driver from app but it never gets connected. I receive notifications to rate the trip but again after clicking the notification it gets disappeared. I am Writing this review after using it for 5 year's. Absolutely Worst experience with the transport management app. If corporate are reading this review, make a note of it before making a decision for implementing this in any company unless the companys admin staff is getting paid by this company to implement it.",
+    "app_version": "11.4.13",
+    "helpful_count": 3,
+    "developer_reply": "Sorry for the inconvenience.\nCan you please reach out to your transport facility manager regarding this issue?\nThey should be able to help you with this.\nWe only create the app and are not responsible for daily operations.\nWrite to us at app@moveinsync.com or use our App Feedback feature for any clarifications. Thank you.",
+    "developer_reply_date": "2024-04-03T10:06:04.249Z",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=1446fce1-8279-4f15-bdd0-4cb18cd36608",
+    "collection": "helpful"
+  },
+  {
+    "review_id": "b9ca6147-fe50-4636-9ebf-9d89dc8a7f0d",
+    "date": "2024-03-06T05:11:03.938Z",
+    "rating": 1,
+    "review_text": "The worst app I have ever seen. The app crashes frequently in first place. When try to make booking or update details it stops working and get closed by itself. After many attempts of reinstallation, still issue continues. When checking the vehicle location, it is not showing the correct location. In short, data, energy and time waste. Please fix. Being in market for long years is not so important, providing user friendly digital service and making the travel experience peaceful is much needed",
+    "app_version": "11.4.18",
+    "helpful_count": 34,
+    "developer_reply": "",
+    "developer_reply_date": "",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b9ca6147-fe50-4636-9ebf-9d89dc8a7f0d",
+    "collection": "helpful"
+  },
+  {
     "review_id": "8e9b5aa8-024f-4657-b497-ca7504f70566",
     "date": "2024-01-14T20:22:32.199Z",
     "rating": 1,
@@ -9021,6 +9069,18 @@
     "developer_reply": "Hi, sorry for the inconvenience. We'll see how we can improve the tracking experience.\nHowever, the OTPs changing is a mandate that is set by your organization. Can you please reach out to your transport facility manager regarding this issue?\nThey should be able to help you with this.\nWrite to us at app@moveinsync.com for any clarifications\n",
     "developer_reply_date": "2024-01-15T10:22:20.844Z",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=8e9b5aa8-024f-4657-b497-ca7504f70566",
+    "collection": "helpful"
+  },
+  {
+    "review_id": "201ff8b8-9e97-48fa-9998-e109590ea757",
+    "date": "2024-01-09T02:57:27.754Z",
+    "rating": 1,
+    "review_text": "Just opening this app takes forever because they want to show 1. A full screen opening animation 2. Popup window with festive greetings and 3. A UI that need full network connectivity just to load. Even a simple web page would perform better than this app. It is the slowest Android app I have used yet it would be needed for time critical moments when you need to check the OTP or track cab position etc. Hope the companies who hire MoveInSync are reading this!",
+    "app_version": "11.4.13",
+    "helpful_count": 1,
+    "developer_reply": "Thanks for the feedback. Yes, a simple web page would perform faster than our app because our app is way more complicated. However, we'll definitely see how we can improve the performance of the application over time. Please write to us at app@moveinsync.com",
+    "developer_reply_date": "2024-01-10T07:25:46.373Z",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=201ff8b8-9e97-48fa-9998-e109590ea757",
     "collection": "helpful"
   },
   {
@@ -9228,6 +9288,18 @@
     "collection": "helpful"
   },
   {
+    "review_id": "dda80836-d156-451f-b2ee-19297b3b43e6",
+    "date": "2022-10-06T17:43:04.398Z",
+    "rating": 1,
+    "review_text": "There is an issue with the app that we need to cancel the trip 24 hours prior to the next one, else it won't get cancelled and you'll get a no show for the same. Does it make sense? For a person who needs to cancel due to personal reasons, there should atleast be a time gap of 12 hours or 6 hours prior to the next one to make it feasible for others as well. One more thing, even if you have a cab scheduled for 5 in the morning, you can't track the same before 1am. Horrible experience!!",
+    "app_version": "11.1.4",
+    "helpful_count": 2,
+    "developer_reply": "Sorry for the inconvenience. Some of these time cut-offs are company mandates. Can you please reach out to your transport facility manager regarding this issue? They should be able to help you with this.\n\nAlso, cabs cannot be tracked so many hours prior as they are not allocated then!",
+    "developer_reply_date": "2022-10-07T06:21:04.868Z",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=dda80836-d156-451f-b2ee-19297b3b43e6",
+    "collection": "helpful"
+  },
+  {
     "review_id": "8061511b-fdd0-4c54-8a32-fc84400ce671",
     "date": "2022-09-10T05:34:28.394Z",
     "rating": 1,
@@ -9389,7 +9461,7 @@
     "rating": 5,
     "review_text": "It's OK. Works sometimes, not always, especially the cab tracking feature. Also, the driver is hardly ever able to meet me without making a call because he is not able to see the pickup location on the app. EDIT: There are some positive changes to the app. The cab tracking feature works now and is quite accurate. The driver is now able to reach me without calling. Rating changed to 5 star from 2 star.",
     "app_version": "9.6.7",
-    "helpful_count": 66,
+    "helpful_count": 67,
     "developer_reply": "Hey Arjun, we understand this can be frustrating and apologize for the inconvenience. We are working towards making this better. In case of any other issues, please reach out to us at app@moveinsync.com. Thank you.",
     "developer_reply_date": "2021-12-07T09:30:11.778Z",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7da87a21-1d17-4a6f-b1c9-b7d78e669506",
@@ -9993,6 +10065,18 @@
     "developer_reply": "Hey,\n\nWe are sorry for the inconvenience.Please share the feedback related to clubbing, routing or overall transport facility with your transport team. Regarding mobile app please elaborate the issue and mention your organisation name and employee id at app@moveinsync.com in the same mail so that we can further investigate.\n\nRegards,\nMIS Team",
     "developer_reply_date": "2019-06-11T07:42:08.400Z",
     "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=c884afce-ee7f-4aa5-bb93-4810deda29ea",
+    "collection": "helpful"
+  },
+  {
+    "review_id": "9db9f5b3-9beb-439b-bd32-d87c4afe005e",
+    "date": "2019-06-06T06:04:56.374Z",
+    "rating": 1,
+    "review_text": "very bad... even driver do not know how to see pick up location on map, bad service , i am using this app most of the time driver do not come on exact pick up location . when i called to driver they told me that now we can' t come on location as we moved ahead. As of my experience this facility very bad. today also driver left me.",
+    "app_version": "6.2.1",
+    "helpful_count": 10,
+    "developer_reply": "Hey Sumit,\n\nWe are sorry for the inconvenience.Please share the feedback related to clubbing, routing or overall transport facility with your transport team. Regarding mobile app please elaborate the issue and mention your organisation name and employee id at app@moveinsync.com in the same mail so that we can further investigate.\n\nRegards,\nMIS Team",
+    "developer_reply_date": "2019-06-07T06:53:52.260Z",
+    "source_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=9db9f5b3-9beb-439b-bd32-d87c4afe005e",
     "collection": "helpful"
   },
   {
