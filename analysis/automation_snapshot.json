@@ -94,12 +94,12 @@
     }
   ],
   "excluded": 0,
-  "collectionSize": 865,
+  "collectionSize": 866,
   "attempted": 5,
   "awaitingReview": 2,
   "pending": 3,
   "approved": 0,
-  "unprocessed": 860,
+  "unprocessed": 861,
   "lastAttempt": "2026-10-15T04:59:03.403224+00:00",
   "benchmark": {
     "evaluated": 4,

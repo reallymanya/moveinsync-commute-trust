@@ -1,17 +1,17 @@
 {
-  "collected_at": "2026-12-07T11:41:45.104Z",
+  "collected_at": "2026-12-14T17:34:04.059Z",
   "source": "Google Play",
   "country": "in",
   "language": "en",
   "app_id": "com.moveinsync.ets",
   "app": {
     "title": "MoveInSync",
-    "score": 4.6405816,
-    "ratings": 116737,
-    "reviews": 23905,
+    "score": 4.636735,
+    "ratings": 116902,
+    "reviews": 23927,
     "installs": "1,000,000+",
     "min_installs": 1000000,
-    "updated": 1795629925000,
+    "updated": 1796901548000,
     "version": "12.24.0",
     "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&hl=en&gl=in"
   },
@@ -20,6 +20,6 @@
     "helpful": 400
   },
   "fetched_before_deduplication": 1000,
-  "unique_reviews": 865,
+  "unique_reviews": 866,
   "note": "Public reviewer names and profile images were intentionally excluded as unnecessary personal data."
 }
